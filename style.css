@@ -13,10 +13,10 @@ html,body{
 	justify-content:center;
 	gap:50px;
 
-	padding-left: 30px;
-	padding-right:70px;
-	padding-top: 30px;
-	padding-bottom:30px;
+	padding-left: 100px;
+	padding-right:140px;
+	padding-top: 100px;
+	padding-bottom:140px;
 }
 .BLeft{
 	display:flex;
@@ -62,7 +62,7 @@ button{
 .git{
 	width:70%;
 	display:flex;
-	flex:0.3;
+	flex:0.22;
 	flex-direction: row;
 	justify-content: center;
 	background: black;
@@ -89,7 +89,7 @@ button{
 .socials{
 	width:70%;
 	display:flex;
-	flex:0.2;
+	flex:0.15;
 	flex-direction: row;
 	gap: 250px;
 }
@@ -136,9 +136,12 @@ button{
 
 img{
 	display:flex;
-	flex:1;
+	flex:0.8;
 	width: 70%;
 	height:100%;
+
+	box-sizing: border-box;
+	padding:180px;
 
 	border-radius: 50%;
 	object-fit: cover;
